@@ -1,0 +1,33 @@
+# Prompt & local investigation artifacts excluded per user request
+PROMPT.md
+rea-postman.json
+
+# Python
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+backend/build/
+backend/dist/
+*.spec
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local data / secrets
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
